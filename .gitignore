@@ -1,0 +1,6 @@
+__pycache__/
+*.csv
+*.mp4
+*.avi
+.idea/
+.DS_Store
